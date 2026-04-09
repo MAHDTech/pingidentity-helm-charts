@@ -15,7 +15,7 @@ metadata:
 type: kubernetes.io/tls
 data:
 {{ ( include "pinglib.gen-cert" . ) | indent 2 }}
-{{- end -}}
+{{- end }}
 
 
 {{- define "pinglib.private-cert" -}}
